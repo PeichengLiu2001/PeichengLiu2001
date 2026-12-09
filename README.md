@@ -1,6 +1,6 @@
 ### Hi, I'm Peicheng Liu (刘沛城)
 
-PhD student at **Space Engineering University**, working on **Rydberg atoms** — high-fidelity quantum control, microwave sensing with Rydberg ensembles, and exciton–polariton condensates in perovskite microcavities.
+PhD student, working on **Rydberg atoms** — high-fidelity quantum control, microwave sensing with Rydberg ensembles, and exciton–polariton condensates in perovskite microcavities.
 
 🌐 [Homepage](https://peichengliu2001.github.io/) · 🆔 [ORCID](https://orcid.org/0009-0004-7278-4227) · 📄 [Publications](https://peichengliu2001.github.io/publications.html)
 
